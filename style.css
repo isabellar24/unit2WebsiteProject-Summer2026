@@ -1,0 +1,50 @@
+body{
+  background-color: lightpink;
+}
+.browniesimg{
+  height:220;
+  width:300;
+  border-radius: 10px;
+  border-color: saddlebrown;
+  border-style: solid;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.saladimg{
+  height:330;
+  width: 300;
+  border-radius: 20px;
+  border-color: aliceblue;
+  border-style: dotted;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.imgofme{
+  height:500;
+  width: 400;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.mainheading{
+  font-family: fantasy;
+  text-align: center;
+  text-decoration: underline;
+  text-decoration-style: dashed;
+  color:white;
+}
+.topicheadings{
+  font-family: fantasy;
+  text-align: center;
+  color:white;
+}
+.heading{
+  font-family: fantasy;
+  color: white;
+}
+.text{
+  color:rebeccapurple;
+  font-family: fantasy;
+}
